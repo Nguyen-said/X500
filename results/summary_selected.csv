@@ -1,0 +1,2 @@
+Exercise,Scenario,x_final_m,y_final_m,z_down_final_m,vx_final_m_s,vy_final_m_s,vz_down_final_m_s,max_abs_Euler_deg
+1,motor_step,NaN,NaN,NaN,NaN,NaN,NaN,NaN

@@ -1,0 +1,5 @@
+Check,AbsoluteError,Tolerance,Pass
+Roll analytical angle (rad),3.37894914670955e-05,0.0002,1
+Pitch analytical angle (rad),3.37894914670955e-05,0.0002,1
+Yaw analytical angle (rad),1.95848021953826e-05,0.0002,1
+Doubled inertia halves roll angle (rad),0,0.0002,1

@@ -1,0 +1,6 @@
+Check,AbsoluteError,Tolerance,Pass
+Drag power nonpositive (W),0,1e-07,1
+Coasting analytical speed (m/s),6.66133814775094e-15,1e-07,1
+No-drag constant speed (m/s),0,1e-07,1
+Rotational decay analytical rate (rad/s),1.66533453693773e-16,1e-07,1
+Gyro does zero mechanical work (W),5.42101086242752e-20,1e-07,1

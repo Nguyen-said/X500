@@ -1,0 +1,5 @@
+Check,AbsoluteError,Tolerance,Pass
+Hover position drift (m),0,1e-08,1
+Hover rotor speed (rad/s),0,1e-08,1
+Hover torque zero (Nm),0,1e-08,1
+Offset persists without controller (m),0,1e-08,1

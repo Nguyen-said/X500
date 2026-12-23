@@ -1,0 +1,4 @@
+Check,AbsoluteError,Tolerance,Pass
+Hover drift (m),0,1e-09,1
+Freefall z at 1 s (m),1.95399252334028e-14,1e-08,1
+Freefall vz at 1 s (m),1.13686837721616e-13,1e-08,1

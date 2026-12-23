@@ -1,0 +1,3 @@
+Check,AbsoluteError,Tolerance,Pass
+Motor speed at one time constant (rad/s),0.287150326683559,0.35,1
+Steady speed (rad/s),4.32009983342141e-12,1e-06,1
